@@ -93,7 +93,6 @@ export const translations = {
     actionRequired: "Action Required",
     arrivalMessage: "Your package has arrived! Please pay the home delivery fee to complete the delivery to your doorstep.",
     payNow: "Pay Now",
-    location: "Location",
   },
 
   de: {
@@ -190,7 +189,6 @@ export const translations = {
     actionRequired: "Handlung erforderlich",
     arrivalMessage: "Ihr Paket ist angekommen! Bitte zahlen Sie die Hauszustellgebühr, um die Lieferung an Ihre Haustür abzuschließen.",
     payNow: "Jetzt bezahlen",
-    location: "Standort",
   },
 
   es: {
@@ -287,7 +285,6 @@ export const translations = {
     actionRequired: "Acción Requerida",
     arrivalMessage: "¡Su paquete ha llegado! Por favor pague la tarifa de entrega a domicilio para completar la entrega a su puerta.",
     payNow: "Pagar Ahora",
-    location: "Ubicación",
   },
 
   cs: {
@@ -384,7 +381,6 @@ export const translations = {
     actionRequired: "Je Vyžadována Akce",
     arrivalMessage: "Váš balík dorazil! Prosím zaplaťte poplatek za doručení domů, abyste dokončili doručení na vaši adresu.",
     payNow: "Zaplatit Nyní",
-    location: "Poloha",
   },
 
   fr: {
@@ -481,7 +477,6 @@ export const translations = {
     actionRequired: "Action Requise",
     arrivalMessage: "Votre colis est arrivé! Veuillez payer les frais de livraison à domicile pour terminer la livraison à votre porte.",
     payNow: "Payer Maintenant",
-    location: "Emplacement",
   },
 
   ar: {
@@ -559,7 +554,7 @@ export const translations = {
     addNewCard: "إضافة بطاقة جديدة",
     incorrectCode: "رمز غير صحيح. يرجى المحاولة مرة أخرى.",
     invalidCode: "رمز غير صالح. يرجى المحاولة مرة أخرى.",
-    deliveryFeeNotice: "لإتمام طلبك، يُطلب دفع رسوم التوصيل إلى المنزل بقيمة 3.00 دولار.",
+    deliveryFeeNotice: "لإتمام طلبك، يُطلب دفع رسوم التوصيل إلى ال��نزل بقيمة 3.00 دولار.",
     
     // Tracking Page
     packageTracking: "تتبع الطرد",
@@ -578,7 +573,6 @@ export const translations = {
     actionRequired: "إجراء مطلوب",
     arrivalMessage: "وصل طردك! يرجى دفع رسوم التوصيل إلى المنزل لإتمام التسليم إلى عتبة بابك.",
     payNow: "ادفع الآن",
-    location: "الموقع",
   },
 
   tr: {
@@ -675,7 +669,6 @@ export const translations = {
     actionRequired: "İşlem Gerekli",
     arrivalMessage: "Paketiniz ulaştı! Kapınıza teslimi tamamlamak için lütfen ev teslimat ücretini ödeyin.",
     payNow: "Şimdi Öde",
-    location: "Konum",
   },
 
   nl: {
@@ -770,7 +763,6 @@ export const translations = {
     actionRequired: "Actie Vereist",
     arrivalMessage: "Uw pakket is aangekomen! Betaal alstublieft het thuisbezorgingstarief om de bezorging aan uw deur af te ronden.",
     payNow: "Nu Betalen",
-    location: "Locatie",
   },
 
   it: {
@@ -867,7 +859,6 @@ export const translations = {
     actionRequired: "Azione Richiesta",
     arrivalMessage: "Il tuo pacco è arrivato! Paga la tariffa di consegna a domicilio per completare la consegna al tuo indirizzo.",
     payNow: "Paga Ora",
-    location: "Posizione",
   },
 
   pt: {
@@ -964,7 +955,6 @@ export const translations = {
     actionRequired: "Ação Necessária",
     arrivalMessage: "Seu pacote chegou! Por favor, pague a taxa de entrega em domicílio para concluir a entrega na sua porta.",
     payNow: "Pagar Agora",
-    location: "Localização",
   },
 
   pl: {
